@@ -10,3 +10,20 @@ The order of the top navigation bar is controlled by the `_data/navigation.yml` 
 ```
 
 However, you can also remove links to other sections by deleting the respective lines from the file. Since the order of the entries in the file determines the order they appear in the navigation bar, changing the order will also adjust their order in the navigation bar.
+
+# Adjusting the Sidebar
+Much of the CSS for the sidebar can be found in `_sass/_sidebar.scss` with the variable settings found in `_sass/_variables.scss`. Generally, if a property is rarely adjusted, the numeric value will be in `_sass/_sidebar.scss`, but if it is more likely to be changed, it will be stored as a variable in `_sass/_variables.scss`.
+
+## Adjusting the Avatar
+The style of the author avatar is controlled by the `.author__avatar` [CSS class](https://www.w3schools.com/cssreF/sel_class.php). You can adjust the size of the adjusting the `max-width` setting which defaults to 175 pixels. Following the `max-width` is the `border-radius` which controls the rounding of the corners of the avatar border. The default `border-radius` of 50% renders as a circle while a setting of 0% renders as a square. Values between 1% and 49% will increase the rounding of the boarder up to a full circle at 50%.
+
+```css
+.author__avatar {
+  /* Other properties clipped for clarity */
+  img {
+    max-width: 175px;     /* The size of the avatar in pixels */
+    border-radius: 50%;   /* The boarder radius as a percentage, 0% will render a square */
+  }
+}
+```
+
