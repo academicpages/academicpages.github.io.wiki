@@ -15,7 +15,7 @@ However, you can also remove links to other sections by deleting the respective 
 Much of the CSS for the sidebar can be found in `_sass/_sidebar.scss` with the variable settings found in `_sass/_variables.scss`. Generally, if a property is rarely adjusted, the numeric value will be in `_sass/_sidebar.scss`, but if it is more likely to be changed, it will be stored as a variable in `_sass/_variables.scss`.
 
 ## Adjusting the Avatar
-The style of the author avatar is controlled by the `.author__avatar` [CSS class](https://www.w3schools.com/cssreF/sel_class.php). You can adjust the size of the adjusting the `max-width` setting which defaults to 175 pixels. Following the `max-width` is the `border-radius` which controls the rounding of the corners of the avatar border. The default `border-radius` of 50% renders as a circle while a setting of 0% renders as a square. Values between 1% and 49% will increase the rounding of the boarder up to a full circle at 50%.
+The style of the author avatar is controlled by the `.author__avatar` [CSS class](https://www.w3schools.com/cssreF/sel_class.php) which can be found in the `_sass/_sidebar.scss` file. You can adjust the size of the adjusting the `max-width` setting which defaults to 175 pixels. Following the `max-width` is the `border-radius` which controls the rounding of the corners of the avatar border. The default `border-radius` of 50% renders as a circle while a setting of 0% renders as a square. Values between 1% and 49% will increase the rounding of the boarder up to a full circle at 50%.
 
 ```css
 .author__avatar {
