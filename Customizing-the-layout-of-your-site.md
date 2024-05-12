@@ -27,3 +27,10 @@ The style of the author avatar is controlled by the `.author__avatar` [CSS class
 }
 ```
 
+# Adjusting the Footer
+## Removing the Sitemap
+The Sitemap link in the footer of you site can be removed by editing the file `_includes/footer/custom.html` and removing the following line:
+
+```html
+<a href="/sitemap/">Sitemap</a>
+```
