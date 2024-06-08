@@ -6,6 +6,9 @@ By default Academic Pages provides five different types of content that are used
 - **Talks** - found in `_talks`, these are intended to list talks given in reverse chronological order (i.e., newest to oldest).
 - **Teaching** - found in `_teaching`, these are intended to list classes talked in reverse chronological order (i.e., newest to oldest).
 
+## Collections and Categories
+Within Academic Pages the majority of user content is classified as either a collection or a category. *Collections* include entries that make up the Portfolio, Publications, Talks, and Teaching and each has a different rendering pathway that allows for customization of the relevant aggregate page. Whereas *category* is intended to offer an additional level of filtering for blog posts and similar entries. Much of this distinction is limited to the programming of the template and rendering of websites that make use of the Academic Pages template. 
+
 # Order of Publications
 By default order of publications is controlled by the following in `_pages/publications.md`
 
