@@ -10,7 +10,7 @@ By default Academic Pages provides five different types of content that are used
 Within Academic Pages the majority of user content is classified as either a collection or a category. *Collections* include entries that make up the Portfolio, Publications, Talks, and Teaching and each has a different rendering pathway that allows for customization of the relevant aggregate page. Whereas *category* is intended to offer an additional level of filtering for blog posts and similar entries. Much of this distinction is limited to the programming of the template and rendering of websites that make use of the Academic Pages template. 
 
 # Order of Publications
-By default order of publications is controlled by the following in `_pages/publications.md`
+The default order of publications is controlled by the following in `_pages/publications.md`
 
 ```liquid
 {% for post in site.publications reversed %}
@@ -18,4 +18,21 @@ By default order of publications is controlled by the following in `_pages/publi
 {% endfor %}
 ```
 
-The `reversed` keyword results in the entries being listed in reverse chronological order (i.e., newest to oldest), removing the keyword will result in chronological order (i.e., oldest to newest)
+The `reversed` keyword results in the entries being listed in reverse chronological order (i.e., newest to oldest), removing the keyword will result in chronological order (i.e., oldest to newest).
+
+# Order of Portfolio
+The default order of publications is controlled by the following in `_pages/portfolio.html`
+
+```liquid
+{% for post in site.portfolio %}
+  {% include archive-single.html %}
+{% endfor %}
+```
+
+In this case, the lack of the `reversed` keyword after `site.portfolio` indicates that the entries will be listed in chronological order (i.e., oldest to newest), adding the keyword as in the following example will result in reverse chronological order (i.e., newest to oldest):
+
+```liquid
+{% for post in site.portfolio reversed %}
+  {% include archive-single.html %}
+{% endfor %}
+```
