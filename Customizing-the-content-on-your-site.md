@@ -10,7 +10,7 @@ By default Academic Pages provides five different types of content that are used
 Within Academic Pages the majority of user content is classified as either a collection or a category. *Collections* include entries that make up the Portfolio, Publications, Talks, and Teaching and each has a different rendering pathway that allows for customization of the relevant aggregate page. Whereas *category* is intended to offer an additional level of filtering for blog posts and similar entries. Much of this distinction is limited to the programming of the template and rendering of websites that make use of the Academic Pages template. 
 
 # Order of Publications
-The default order of publications is controlled by the following in `_pages/publications.md`
+The default order of publications is controlled by code similar to the following in `_pages/publications.md` or `_pages/publications.html` (depending on the version of the template you are using):
 
 ```liquid
 {% for post in site.publications reversed %}
