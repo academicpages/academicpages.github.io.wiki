@@ -1,6 +1,30 @@
 # Introduction
 While the Academic Pages is intended to allow you to get a website up and running as quickly and easily as possible, a high degree of customization is also possible. While some of the customization can be completed by editing data files, some of the customization will require modifications to [CSS](https://www.w3schools.com/css/) or [HTML](https://www.w3schools.com/html/). 
 
+# Adjusting Collections Included
+In order to remove collections from your website you will need to do the following. First, update the `_config.yml` in the following setting:
+
+```yaml
+defaults:
+  # _posts
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      comments: true
+      share: true
+      related: true
+```
+
+Where the `scope` tag indicates the start of a new page type, Blog Posts or `_posts` in the above example. Removing a section from this setting will prevent the given page type from being rendered by the template for inclusion in your website.
+
+Next, if you remove one of the types of content that are included with Academic Pages by default, you will need to edit the `_data/navigation.yml` file to update the links at the top of the page as well. Followed by removing it from the `collections` tag in `_config.yml`.
+
+Finally, you will need to delete the relevant directory and its contents to prevent the data from being returned by the server.
+
 # Order of Navigation Bar
 The order of the top navigation bar is controlled by the `_data/navigation.yml` file which is written in standard [YAML](https://yaml.org/). When setting up your website you may have deleted the following lines to remove the link markdown hints page:
 
