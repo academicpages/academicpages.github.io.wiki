@@ -9,7 +9,24 @@ By default Academic Pages provides five different types of content that are used
 ## Collections and Categories
 Within Academic Pages the majority of user content is classified as either a collection or a category. *Collections* include entries that make up the Portfolio, Publications, Talks, and Teaching and each has a different rendering pathway that allows for customization of the relevant aggregate page. Whereas *category* is intended to offer an additional level of filtering for blog posts and similar entries. Much of this distinction is limited to the programming of the template and rendering of websites that make use of the Academic Pages template. 
 
-# Order of Publications
+# Publications
+
+## Publication Categories
+In order versions of the Academic Pages template, all publications are rendered in reverse chronological order (i.e., newest to oldest) with no regard to the publication venue (e.g., book, journal, conference papers, etc.). However, as the template approaches the v0.9 release, support for publications categories was added. By default the following categories are included in the `_config.yml`
+
+```yaml
+publication_category:
+  books:
+    title: 'Books'
+  manuscripts:
+    title: 'Journal Articles'    
+  conferences:
+    title: 'Conference Papers'
+```
+
+Where primary entry is the publication category (ex., `manuscripts`) and the `title` is what will be rendered on the [Publications page](https://academicpages.github.io/publications/). The specific category can then be supplied in the header of the publication (ex., `category: manuscripts`) as [shown in the examples](https://github.com/academicpages/academicpages.github.io/tree/master/_publications). If you do not wish to use publication categories, simply comment out or remove the `publication_category` section from the `_config.yml` file.
+
+## Order of Publications
 The default order of publications is controlled by code similar to the following in `_pages/publications.md` or `_pages/publications.html` (depending on the version of the template you are using):
 
 ```liquid
