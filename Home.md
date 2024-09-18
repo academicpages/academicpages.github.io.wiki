@@ -1,6 +1,6 @@
 # Introduction
 
-**Academic Pages** is a detached fork of the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) with additional features intended to be of use to academic audiences. While *most* information concerning modifications to [Jekyll themes](https://jekyllrb.com/docs/themes/) or Minimal Mistakes will apply, there are some nuances that are inherent this theme.
+**Academic Pages** is a detached fork of the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) with additional features intended to be of use to academic audiences. While *most* information concerning modifications to [Jekyll themes](https://jekyllrb.com/docs/themes/) or Minimal Mistakes will apply, there are some nuances that are inherent this theme. Additionally, as Academic Pages is built upon GitHub Pages, the number of dependencies that it supports is limited to [those supported by GitHub Pages](https://pages.github.com/versions/) when deploying sites.
 
 # Modifying your site
 - [Customizing the content on your site](https://github.com/academicpages/academicpages.github.io/wiki/Customizing-the-content-on-your-site)
