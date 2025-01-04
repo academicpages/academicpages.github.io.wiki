@@ -6,3 +6,6 @@
 - [Customizing the content on your site](https://github.com/academicpages/academicpages.github.io/wiki/Customizing-the-content-on-your-site)
 - [Customizing the layout of your site](https://github.com/academicpages/academicpages.github.io/wiki/Customizing-the-layout-of-your-site)
 - [How can I add additional social media?](https://github.com/academicpages/academicpages.github.io/wiki/How-can-I-add-additional-social-media%3F)
+
+# Adding automation to your site
+- [Updating the Talk Map locations](https://github.com/academicpages/academicpages.github.io/wiki/Updating-the-Talk-Map-locations)
