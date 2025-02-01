@@ -9,3 +9,6 @@
 
 # Adding automation to your site
 - [Updating the Talk Map locations](https://github.com/academicpages/academicpages.github.io/wiki/Updating-the-Talk-Map-locations)
+
+# Managing your site
+- [Adding Google Analytics](https://github.com/academicpages/academicpages.github.io/wiki/Adding-Google-Analytics)
