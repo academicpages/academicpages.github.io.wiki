@@ -22,4 +22,4 @@ Next, replace all the things in `/_includes/analytics.html` with your tag script
 </script>
 ```
 
-Where `YOUR_TAG` is the tag provided to you by Google.
+Where `YOUR_TAG` is the tag provided to you by Google, additional tips for the Google Analytics TAG can be found in [Google's FAQ](https://support.google.com/analytics/answer/9539598).
