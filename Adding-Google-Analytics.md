@@ -17,8 +17,8 @@ Next, replace all the things in `/_includes/analytics.html` with your tag script
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 
-
-<!-- end custom analytics snippet -->	  gtag('config', YOUR_TAG');
+  <!-- end custom analytics snippet -->
+  gtag('config', YOUR_TAG');
 </script>
 ```
 
