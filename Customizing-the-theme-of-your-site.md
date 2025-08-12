@@ -3,12 +3,9 @@
 Academic Pages introduced support for templates with the v0.8.3 release, which updated the organization of the `_sass` directory and updated the site to use [CSS custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties) exposed via the [`:root` pseudo-classes](https://developer.mozilla.org/en-US/docs/Web/CSS/:root). This allows for themes to be easily created for sites that use Academic Pages and for them to be changed by changing the `site_theme` variable in `_config.yml`.
 
 ## Default Theme
-The default theme for Academic Pages is a light mode theme. If the `site_theme` property is not set in `_config.yml` or if it is set to `default` this is the theme that will be rendered.
+The default theme for Academic Pages supports toggling between light and dark mode, and selects the approprate one if the site browser has a setting already defined. If the `site_theme` property is not set in `_config.yml` or if it is set to `default` this is the theme that will be rendered.
 
 ![Light Mode theme for Academic Pages](https://raw.githubusercontent.com/academicpages/academicpages.github.io/refs/heads/master/images/themes/homepage-light.png)
-
-## Dark Theme
-The dark mode theme for Academic Pages can be accessed by setting the `site_theme` property in `_config.yml` to `dark`.
 
 ![Dark Mode theme for Academic Pages](https://raw.githubusercontent.com/academicpages/academicpages.github.io/refs/heads/master/images/themes/homepage-dark.png)
 
