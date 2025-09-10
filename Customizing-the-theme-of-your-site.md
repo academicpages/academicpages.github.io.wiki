@@ -3,11 +3,18 @@
 Academic Pages introduced support for templates with the v0.8.3 release, which updated the organization of the `_sass` directory and updated the site to use [CSS custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties) exposed via the [`:root` pseudo-classes](https://developer.mozilla.org/en-US/docs/Web/CSS/:root). This allows for themes to be easily created for sites that use Academic Pages and for them to be changed by changing the `site_theme` variable in `_config.yml`.
 
 ## Default Theme
-The default theme for Academic Pages supports toggling between light and dark mode, and selects the approprate one if the site browser has a setting already defined. If the `site_theme` property is not set in `_config.yml` or if it is set to `default` this is the theme that will be rendered.
+The default theme for Academic Pages supports toggling between light and dark mode, and selects the appropriate one if the user has preference selected. If the `site_theme` property is not set in `_config.yml` or if it is set to `default` this is the theme that will be rendered.
 
 ![Light Mode theme for Academic Pages](https://raw.githubusercontent.com/academicpages/academicpages.github.io/refs/heads/master/images/themes/homepage-light.png)
 
 ![Dark Mode theme for Academic Pages](https://raw.githubusercontent.com/academicpages/academicpages.github.io/refs/heads/master/images/themes/homepage-dark.png)
+
+## Air Theme
+The Air theme for Academic Pages also supports toggling between light and dark mode, and selects the appropriate one if the user has preference selected. This theme can be selected by setting `site_theme` in `_config.yml` to `air`.
+
+![Light Mode theme for Academic Pages](https://raw.githubusercontent.com/academicpages/academicpages.github.io/refs/heads/master/images/themes/homepage-air-light.png)
+
+![Dark Mode theme for Academic Pages](https://raw.githubusercontent.com/academicpages/academicpages.github.io/refs/heads/master/images/themes/homepage-air-dark.png)
 
 # Creating Themes
 The template looks for themes in `_sass/theme` and expects them to be prefixed with an underscore (e.g., `_default.scss`). The majority of the settings of the theme are exposed as CSS custom properties which allows them to be adjusted on the fly in the web browser. However, there are a couple variables that are used when rendering the website during deployment. These variable names should not be changed as they will break the site, but the values can be adjusted to control the appearance of you site.
