@@ -28,6 +28,32 @@ publication_category:
 
 Where primary entry is the publication category (ex., `manuscripts`) and the `title` is what will be rendered on the [Publications page](https://academicpages.github.io/publications/). The specific category can then be supplied in the header of the publication (ex., `category: manuscripts`) as [shown in the examples](https://github.com/academicpages/academicpages.github.io/tree/master/_publications). If you do not wish to use publication categories, simply comment out or remove the `publication_category` section from the `_config.yml` file.
 
+Additional categories can be added by appending them to the list under `publication_category`; for example, to add "Preprints" as a publication category, `publication_category` would need to be updated as follows:
+
+```yaml
+publication_category:
+  books:
+    title: 'Books'
+  manuscripts:
+    title: 'Journal Articles'    
+  conferences:
+    title: 'Conference Papers'
+  preprints:
+    title: 'Preprints'
+```
+
+Note that the *key* field (ex., `books`, `manuscripts`, ect.) is case sensitive and it is recommended that it be limited to lowercase character with underscores if possible. The `value` field may contain any printable characters as long as they are enclosed by either single or double quotes. if quotes are needed as part of the title, can can be escaped by using either a backslash:
+
+```yaml
+message: "This string contains a \"double quote\" and a backslash \\."
+```
+
+or by double quoting:
+
+```yaml
+message: 'This string contains a single ''quote''.'
+```
+
 ## Order of Publications
 The default order of publications is controlled by code similar to the following in `_pages/publications.md` or `_pages/publications.html` (depending on the version of the template you are using):
 
