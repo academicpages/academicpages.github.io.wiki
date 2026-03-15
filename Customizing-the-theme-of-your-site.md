@@ -9,12 +9,35 @@ The default theme for Academic Pages supports toggling between light and dark mo
 
 ![Dark Mode theme for Academic Pages](https://raw.githubusercontent.com/academicpages/academicpages.github.io/refs/heads/master/images/themes/homepage-dark.png)
 
-## Air Theme
-The Air theme for Academic Pages also supports toggling between light and dark mode, and selects the appropriate one if the user has preference selected. This theme can be selected by setting `site_theme` in `_config.yml` to `air`.
+## Alternative Themes
+Five (5) additional themes are available for Academic Pages. All of these alternative themes support toggling between light and dark mode, and selects the appropriate one if the user has preference selected as a system / browser default. These theme can be selected by setting `site_theme` in `_config.yml` to `air`, `sunrise`, `mint`, `dirt` or `contrast`.
 
-![Light Mode theme for Academic Pages](https://raw.githubusercontent.com/academicpages/academicpages.github.io/refs/heads/master/images/themes/homepage-air-light.png)
+### Air Theme
+![Light Mode Air theme for Academic Pages](https://raw.githubusercontent.com/academicpages/academicpages.github.io/refs/heads/master/images/themes/homepage-air-light.png)
 
-![Dark Mode theme for Academic Pages](https://raw.githubusercontent.com/academicpages/academicpages.github.io/refs/heads/master/images/themes/homepage-air-dark.png)
+![Dark Mode Air theme for Academic Pages](https://raw.githubusercontent.com/academicpages/academicpages.github.io/refs/heads/master/images/themes/homepage-air-dark.png)
+
+### Contrast Theme
+![Light Mode Contrast theme for Academic Pages](https://raw.githubusercontent.com/academicpages/academicpages.github.io/refs/heads/master/images/themes/homepage-contrast-light.png)
+
+![Dark Mode Contrast theme for Academic Pages](https://raw.githubusercontent.com/academicpages/academicpages.github.io/refs/heads/master/images/themes/homepage-contrast-dark.png)
+
+### Dirt Theme
+![Light Mode Dirt theme for Academic Pages](https://raw.githubusercontent.com/academicpages/academicpages.github.io/refs/heads/master/images/themes/homepage-dirt-light.png)
+
+![Dark Mode Dirt theme for Academic Pages](https://raw.githubusercontent.com/academicpages/academicpages.github.io/refs/heads/master/images/themes/homepage-dirt-dark.png)
+
+### Mint Theme
+![Light Mode Mint  theme for Academic Pages](https://raw.githubusercontent.com/academicpages/academicpages.github.io/refs/heads/master/images/themes/homepage-mint-light.png)
+
+![Dark Mode Mint theme for Academic Pages](https://raw.githubusercontent.com/academicpages/academicpages.github.io/refs/heads/master/images/themes/homepage-mint-dark.png)
+
+### Sunrise Theme
+![Light Mode Sunrise theme for Academic Pages](https://raw.githubusercontent.com/academicpages/academicpages.github.io/refs/heads/master/images/themes/homepage-sunrise-light.png)
+
+![Dark Mode Sunrise  theme for Academic Pages](https://raw.githubusercontent.com/academicpages/academicpages.github.io/refs/heads/master/images/themes/homepage-sunrise-dark.png)
+
+
 
 # Creating Themes
 The template looks for themes in `_sass/theme` and expects them to be prefixed with an underscore (e.g., `_default.scss`). The majority of the settings of the theme are exposed as CSS custom properties which allows them to be adjusted on the fly in the web browser. However, there are a couple variables that are used when rendering the website during deployment. These variable names should not be changed as they will break the site, but the values can be adjusted to control the appearance of you site.
