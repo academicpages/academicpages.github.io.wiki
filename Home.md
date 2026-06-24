@@ -8,6 +8,9 @@
 - [Customizing the theme of your site](https://github.com/academicpages/academicpages.github.io/wiki/Customizing-the-theme-of-your-site)
 - [How can I add additional social media?](https://github.com/academicpages/academicpages.github.io/wiki/How-can-I-add-additional-social-media%3F)
 
+# Adding content to your site
+- [Adding Plotly plots to your site](https://github.com/academicpages/academicpages.github.io/wiki/Adding-Plotly-plots-to-your-site)
+
 # Adding automation to your site
 - [Updating the Talk Map locations](https://github.com/academicpages/academicpages.github.io/wiki/Updating-the-Talk-Map-locations)
 
